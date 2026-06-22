@@ -1,1 +1,0 @@
-# Magal-Tech-Initiative
