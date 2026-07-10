@@ -18,6 +18,7 @@ import educationImg from "../assets/domains/education.jpg";
 import logistiqueImg from "../assets/domains/logistique.jpg";
 import inclusionImg from "../assets/domains/inclusion.jpg";
 import santeImg from "../assets/domains/sante.jpg";
+import unchkLogo from "../assets/partners/unchk.png";
 
 export const domainData: DomainItem[] = [
   {
@@ -101,7 +102,7 @@ export const domainData: DomainItem[] = [
  * un cadre vide réservé est affiché.
  */
 export const partners: Partner[] = [
-  { name: "UNCHK", logo: null },
+  { name: "UNCHK", logo: unchkLogo },
   { name: "Ville de Touba", logo: null },
   { name: "Sonatel", logo: null },
   { name: "Orange Digital Center", logo: null },
